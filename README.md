@@ -8,6 +8,16 @@ Articles from [samuiwater.com](https://samuiwater.com/).
 
 <!-- LATEST:START -->
 
+### [Prepare Empty Bottles for Pickup in Samui Effortlessly](https://samuiwater.com/)
+
+Accumulating empty plastic water bottles on your kitchen floor creates unnecessary clutter. When you prepare empty bottles for pickup during routine Samui Water deliveries, you clear your indoor space without paying transport fees or driving across the island.
+
+Rinsing used containers and removing caps before collection keeps your storage tidy and prevents ants. Placing your sorted crates directly beside your entrance ensures the delivery team spots them immediately during your scheduled water drop.
+
+Free doorstep collection saves you from driving to recycling centers, paying handyman fees, or sending plastic to local landfills. Select empty bottle pickup during your next online water order to keep your island home clean and organized.
+
+*November 30, 2026 · EN*
+
 ### [Quick Fridge Stocking with Small Water Bottles in Samui](https://samuiwater.com/)
 
 Arriving at your Samui villa to find an empty refrigerator creates immediate stress about safe drinking water. You can skip heavy lifting, store trips, and hunting for local markets by arranging scheduled delivery before your trip begins. Standard rental refrigerators in Samui often have narrow door racks that block bulky jugs, but half-litre bottles fit compact spaces smoothly and chill quickly. Ordering online takes minutes and lets you choose your supply volume while avoiding cash handling. Doorstep delivery brings factory-sealed water directly to your rental villa so you can start your holiday completely relaxed.
