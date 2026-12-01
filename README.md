@@ -8,6 +8,16 @@ Articles from [samuiwater.com](https://samuiwater.com/).
 
 <!-- LATEST:START -->
 
+### [Driver Water Bottle Pickup Service Expectations in Samui](https://samuiwater.com/)
+
+Empty plastic water bottles gather in your kitchen and take up valuable floor space on a hot Samui afternoon. A scheduled water bottle pickup service clears these empty containers right at your villa gate during regular drinking water deliveries.
+
+Staging your empty crates outside your front door keeps your indoor floor clean and allows the driver to swap empty plastic bottle crates for fresh stock instantly. This doorstep collection eliminates travel time to a local recycling center and keeps your daily routine organized without extra fees.
+
+Schedule your next water delivery online with Samui Water to request doorstep bottle collection and keep your property clean and hassle-free.
+
+*December 1, 2026 · EN*
+
 ### [Prepare Empty Bottles for Pickup in Samui Effortlessly](https://samuiwater.com/)
 
 Accumulating empty plastic water bottles on your kitchen floor creates unnecessary clutter. When you prepare empty bottles for pickup during routine Samui Water deliveries, you clear your indoor space without paying transport fees or driving across the island.
