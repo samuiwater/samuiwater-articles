@@ -8,6 +8,14 @@ Articles from [samuiwater.com](https://samuiwater.com/).
 
 <!-- LATEST:START -->
 
+### [Pause and Resume Your Samui Water Delivery Subscription](https://samuiwater.com/)
+
+Going on holiday from Samui and worried about water crates stacking up at your door? You can manage your Samui Water subscription online in under five minutes. Log into your account dashboard to pause scheduled drop-offs before your flight and set an automatic resume date for your return.
+
+Pausing your service keeps your doorstep clear while you are away and stops recurring charges. When you pick your return date, fresh bottled water will wait for you at home the day you arrive back on the island. You can also update bottle sizes or quantities on your dashboard before service restarts.
+
+*December 8, 2026 · EN*
+
 ### [Estimating Office Staff Water Requirements in Samui](https://samuiwater.com/)
 
 Running out of office water per employee during a hot day in Samui halts work quickly. To keep your team focused, calculate baseline drinking needs at two litres per person each working day. Tropical island heat can increase consumption by fifty percent, so adjust your inventory higher during dry months. Combine large bottles for kitchen carafes with portable small bottles for desk work to keep the office organized. Set up scheduled weekly deliveries and add extra bottles for visiting clients so staff reserves remain untouched. Auditing your weekly consumption prevents mid-week stockouts and ensures a reliable supply.
