@@ -8,6 +8,12 @@ Articles from [samuiwater.com](https://samuiwater.com/).
 
 <!-- LATEST:START -->
 
+### [How to Pay Securely for Water Delivery Online in Samui](https://samuiwater.com/)
+
+Paying securely online for water delivery in Samui locks in your chosen drop-off slot instantly while protecting your payment card details through encrypted gateway links. You can choose 0.5 litre or 1.5 litre bottles, enter your address, and complete your card payment in seconds. Using the online checkout removes the need for cash at your door and guarantees your delivery window on our dispatch calendar.
+
+*December 17, 2026 · EN*
+
 ### [Reaching Remote Properties for Water Delivery in Samui](https://samuiwater.com/)
 
 Running out of drinking water at a hillside villa in Samui brings instant worry during hot weather. Choosing scheduled water delivery remote villa options keeps your island home continuously stocked without heavy lifting or supermarket trips.
