@@ -8,6 +8,12 @@ Articles from [samuiwater.com](https://samuiwater.com/).
 
 <!-- LATEST:START -->
 
+### [Water Delivery Time Slots and Driver Arrival Alerts in Samui](https://samuiwater.com/)
+
+Running out of drinking water on a hot afternoon brings stress. Scheduling your water delivery online with Samui Water secures exact arrival time slots so you never have to guess when your supplies will reach your door. Entering your correct address coordinates during online checkout prevents island drivers from getting lost on narrow lanes. Automated text alerts notify you right before the driver arrives, letting you plan your day without waiting around. Instant digital payment verification locks in your delivery slot quickly and sends a receipt straight to your phone. Drivers hand clean crates of water directly to your doorway. Select your bottle count and complete your payment online today to secure your arrival window.
+
+*December 21, 2026 · EN*
+
 ### [Guest Room Hydration with Small Bottled Water in Samui](https://samuiwater.com/)
 
 Maintaining high hospitality standards in Samui means keeping guest rooms stocked with chilled half-litre water bottles. Running low on water during busy check-in weeks creates unnecessary stress for hosts and leaves tired travelers unsatisfied.
